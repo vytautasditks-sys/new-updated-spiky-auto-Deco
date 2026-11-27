@@ -1,0 +1,29 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"mac": "2.2091"
+	},
+	"id": "spikydeco.spiky-deco-mod",
+	"name": "Spiky Deco Mod",
+	"version": "v1.1.0",
+	"developer": "SpikyDeco",
+	"description": "Auto-decorate selected blocks with 15 stackable styles and 10 color themes: neon, glow, parallax, circuits, sparkles and more.",
+	"tags": ["editor", "utility", "content"],
+	"dependencies": {
+		"geode.node-ids": {
+			"version": ">=1.0.0",
+			"importance": "suggested"
+		}
+	},
+	"settings": {
+		"first-channel": {
+			"name": "First color channel",
+			"description": "The theme uses this color channel and the next 6 (default 901-907). Pick a range your level doesn't use.",
+			"type": "int",
+			"default": 901,
+			"min": 1,
+			"max": 993
+		}
+	}
+}
